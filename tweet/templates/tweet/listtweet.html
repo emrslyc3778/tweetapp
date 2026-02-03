@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    {% for tweet in tweets %}
+        <div class="card" style="padding:10px;",background-color:#e3e3e3;>
+            <div class="card-header" style="background-color:#d3d3d3;">
+                <h5>{{ tweet.nickname }}</h5>
+            </div>
+            <div class="card-body">            
+                <p>{{ tweet.message }}</p> 
+            </div>            
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h2>Add a New Tweet</h2>
+<div class=" container tweetlabel">
+<form action="" method="POST"> 
+  {% csrf_token %}  
+  {% for field in form %}
+    <div class="mb-3">
+      {{field.label_tag}}
+      {{field}}
+    </div>
+    {%endfor%}
+    <button type="submit" class="btn btn-primary">send tweet</button>
+</form>
+  </div>    
+{% endblock %}
